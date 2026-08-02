@@ -1,0 +1,57 @@
+{
+  "psicologo": {
+    "nombre": "Lic. Martín Aguirre",
+    "titulo": "Psicólogo · M.N. 45.678",
+    "foto": "./img/primerafoto.png",
+    "bio": [
+      "Acompaño procesos terapéuticos para adultos y adolescentes desde un enfoque cognitivo-conductual integrado con herramientas de terapia contextual.",
+      "Trabajo con la convicción de que el primer paso —pedir el turno— suele ser el más difícil. Por eso el consultorio está pensado para que ese paso sea simple, claro y sin vueltas."
+    ],
+    "credenciales": [
+      "Lic. en Psicología (UBA)",
+      "Posgrado en Terapia Cognitivo-Conductual",
+      "Formación en Terapia de Aceptación y Compromiso (ACT)",
+      "+8 años de experiencia clínica"
+    ]
+  },
+  "contacto": {
+    "whatsapp": "5491166784500",
+    "whatsappVisible": "+54 9 11 6678-4500",
+    "mensajePredefinido": "Hola, quiero pedir un turno con el Lic. Aguirre.",
+    "horarioAtencionTurnos": "Turnos por WhatsApp: Lunes a Viernes de 9 a 19 hs",
+    "direccion": "Av. Rivadavia 1234, Piso 3° Of. B, CABA",
+    "email": "contacto@consultorio-aguirre.com.ar"
+  },
+  "modalidades": [
+    {
+      "icono": "bi-laptop",
+      "titulo": "Virtual",
+      "descripcion": "Sesiones por videollamada, desde donde estés. Misma calidad de escucha, sin traslados."
+    },
+    {
+      "icono": "bi-building",
+      "titulo": "Presencial",
+      "descripcion": "Consultorio privado y silencioso en CABA, con horarios de mañana y tarde."
+    }
+  ],
+  "especialidades": [
+    { "icono": "bi-cloud-drizzle", "titulo": "Ansiedad y estrés", "descripcion": "Herramientas concretas para bajar la intensidad del malestar en el día a día." },
+    { "icono": "bi-heartbreak", "titulo": "Duelo y pérdidas", "descripcion": "Un espacio para procesar pérdidas a tu propio ritmo, sin apuro." },
+    { "icono": "bi-people", "titulo": "Vínculos y pareja", "descripcion": "Trabajar la comunicación, los límites y los acuerdos en las relaciones." },
+    { "icono": "bi-emoji-smile", "titulo": "Autoestima", "descripcion": "Revisar la relación con uno mismo y construir una base más estable." },
+    { "icono": "bi-moon-stars", "titulo": "Insomnio y descanso", "descripcion": "Abordaje de hábitos y pensamientos que interfieren con el sueño." },
+    { "icono": "bi-person-arms-up", "titulo": "Adolescentes", "descripcion": "Acompañamiento en la etapa de cambios, con un lenguaje que respeta su momento." }
+  ],
+  "proceso": [
+    { "titulo": "Escribís por WhatsApp", "descripcion": "Contás brevemente qué te trae a consulta y coordinamos día y horario." },
+    { "titulo": "Primera consulta", "descripcion": "Nos conocemos, ponemos en palabras el motivo de consulta y armamos un plan de trabajo." },
+    { "titulo": "Continuidad", "descripcion": "Sesiones semanales o quincenales, virtuales o presenciales, al ritmo que necesites." }
+  ],
+  "faq": [
+    { "pregunta": "¿Cómo pido un turno?", "respuesta": "Siempre por WhatsApp, al +54 9 11 6678-4500, dentro del horario de Lunes a Viernes de 9 a 19 hs. Es la vía más rápida para coordinar día y horario." },
+    { "pregunta": "¿Las sesiones virtuales son igual de efectivas?", "respuesta": "Sí. La evidencia muestra resultados equivalentes a la modalidad presencial para la gran mayoría de los motivos de consulta." },
+    { "pregunta": "¿Cada cuánto son las sesiones?", "respuesta": "Habitualmente semanales, sobre todo al inicio del proceso. Se puede ajustar según la etapa del tratamiento." },
+    { "pregunta": "¿Atendés obras sociales?", "respuesta": "El consultorio trabaja de forma particular. Se entrega factura para reintegro según tu cobertura." },
+    { "pregunta": "¿Cuánto dura cada sesión?", "respuesta": "50 minutos, tanto en modalidad virtual como presencial." }
+  ]
+}

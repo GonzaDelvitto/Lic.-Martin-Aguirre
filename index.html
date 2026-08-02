@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lic. Martín Aguirre · Psicólogo | Turnos virtuales y presenciales</title>
+<meta name="description" content="Consultorio de psicología con atención virtual y presencial. Pedí tu turno siempre por WhatsApp.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Barra de aviso: refuerza el CTA principal en todo momento -->
+<div class="top-bar">
+  Los turnos se coordinan siempre por WhatsApp · <span data-wa-horario></span>
+</div>
+
+<!-- ================= NAV ================= -->
+<div class="nav-wrap">
+  <nav class="nav">
+    <a href="#inicio" class="brand">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <span data-nombre>Consultorio</span>
+    </a>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#modalidades">Modalidades</a></li>
+      <li><a href="#sobre-mi">Sobre mí</a></li>
+      <li><a href="#especialidades">Especialidades</a></li>
+      <li><a href="#proceso">Cómo funciona</a></li>
+      <li><a href="#pedir-turno">Pedir turno</a></li>
+      <li><a href="#faq">Preguntas</a></li>
+    </ul>
+
+    <div class="nav-cta">
+      <a class="btn btn-cobre btn-sm" data-wa-link href="#" target="_blank" rel="noopener">
+        <i class="bi bi-whatsapp"></i><span>Pedir turno</span>
+      </a>
+      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">
+        <i class="bi bi-list"></i>
+      </button>
+    </div>
+  </nav>
+</div>
+
+<main>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="inicio">
+    <div class="container">
+      <div class="hero-content">
+        <span class="eyebrow" data-hero-in>Psicología clínica · Virtual y presencial</span>
+        <h1 data-hero-in>Un espacio para pensarte con calma</h1>
+        <p class="hero-sub" data-hero-in>
+          Acompañamiento terapéutico para adultos y adolescentes, con sesiones virtuales o presenciales en CABA.
+          El primer paso es simple: escribir por WhatsApp.
+        </p>
+        <div class="hero-actions" data-hero-in>
+          <a class="btn btn-cobre" data-wa-link href="#" target="_blank" rel="noopener">
+            <i class="bi bi-whatsapp"></i> Pedir turno por WhatsApp
+          </a>
+          <a class="btn btn-outline" href="#pedir-turno">Solicitar turno</a>
+        </div>
+        <div class="hero-note" data-hero-in>
+          <i class="bi bi-clock"></i>
+          <span data-wa-horario></span> · al <span data-wa-numero></span>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="false">
+        <div class="respiro r3" data-hero-in></div>
+        <div class="respiro r2" data-hero-in></div>
+        <div class="respiro r1" data-hero-in></div>
+        <div class="foto-frame" data-foto data-hero-in></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MODALIDADES ================= -->
+  <section id="modalidades">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Cómo trabajamos</span>
+        <h2>La modalidad la elegís vos</h2>
+        <p>Ambas opciones tienen el mismo encuadre profesional y la misma disponibilidad de turnos.</p>
+      </div>
+      <div class="modalidades-grid" data-modalidades data-reveal-group></div>
+    </div>
+  </section>
+
+  <!-- ================= SOBRE MI ================= -->
+  <section class="sobre-mi" id="sobre-mi" style="background:var(--bruma-alt);">
+    <div class="container">
+      <div class="sobre-mi-foto reveal" data-foto></div>
+      <div>
+        <span class="eyebrow">Sobre mí</span>
+        <h2 data-nombre>Nombre del psicólogo</h2>
+        <p data-titulo-profesional style="font-family:var(--font-mono); font-size:.85rem; color:var(--musgo); margin-bottom:24px;"></p>
+        <div data-bio></div>
+        <ul class="credenciales" data-credenciales></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ESPECIALIDADES ================= -->
+  <section id="especialidades">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Áreas de abordaje</span>
+        <h2>Motivos de consulta frecuentes</h2>
+        <p>Si tu situación no está en esta lista, escribime igual: lo conversamos en la primera consulta.</p>
+      </div>
+      <div class="especialidades-grid" data-especialidades data-reveal-group></div>
+    </div>
+  </section>
+
+  <!-- ================= PROCESO ================= -->
+  <section id="proceso" style="background:var(--bruma-alt);">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Empezar es simple</span>
+        <h2>Tres pasos, sin vueltas</h2>
+      </div>
+      <div class="proceso-lista" data-proceso data-reveal-group></div>
+    </div>
+  </section>
+
+  <!-- ================= SOLICITAR TURNO ================= -->
+  <section id="pedir-turno">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Coordinemos tu turno</span>
+        <h2>Contame cuándo te vendría bien</h2>
+        <p>Completá el formulario con tu preferencia de día y horario. Se abre WhatsApp con el mensaje ya armado para confirmar la disponibilidad real.</p>
+      </div>
+
+      <div class="agenda-panel reveal">
+        <form id="form-turno" class="form-turno">
+          <div class="form-grid">
+            <div class="campo">
+              <label for="turno-nombre">Tu nombre *</label>
+              <input type="text" id="turno-nombre" required placeholder="Nombre y apellido">
+            </div>
+            <div class="campo">
+              <label for="turno-modalidad">Modalidad preferida</label>
+              <select id="turno-modalidad">
+                <option value="Virtual">Virtual</option>
+                <option value="Presencial">Presencial</option>
+                <option value="Cualquiera de las dos">Cualquiera de las dos</option>
+              </select>
+            </div>
+          </div>
+          <div class="campo">
+            <label for="turno-preferencia">Día y horario que te quedaría cómodo *</label>
+            <input type="text" id="turno-preferencia" required placeholder="Ej: Martes o jueves por la tarde">
+          </div>
+          <div class="campo">
+            <label for="turno-motivo">Motivo de consulta (opcional)</label>
+            <textarea id="turno-motivo" placeholder="Contame brevemente qué te gustaría trabajar"></textarea>
+          </div>
+          <button type="submit" class="btn btn-cobre" style="width:100%; justify-content:center;">
+            <i class="bi bi-whatsapp"></i> Enviar solicitud por WhatsApp
+          </button>
+          <p class="modal-nota"><i class="bi bi-info-circle"></i> Esto abre WhatsApp con tu mensaje ya escrito. El turno queda confirmado cuando te respondo por ese medio.</p>
+          <p class="form-confirmacion" id="turno-confirmacion"><i class="bi bi-check-circle-fill"></i> ¡Listo! Se abrió WhatsApp con tu solicitud.</p>
+        </form>
+
+        <!-- Cancelar / reprogramar -->
+        <div class="cancelar-card">
+          <span class="eyebrow" style="margin-bottom:4px;">¿Ya tenés un turno?</span>
+          <h3 style="grid-column:1/-1; font-size:1.1rem; margin-bottom:4px;">Cancelalo o reprogramalo acá</h3>
+          <form id="form-cancelar" class="form-cancelar-grid">
+            <div class="campo">
+              <label for="cancelar-nombre">Tu nombre</label>
+              <input type="text" id="cancelar-nombre" required placeholder="Nombre y apellido">
+            </div>
+            <div class="campo">
+              <label for="cancelar-fecha">Fecha del turno</label>
+              <input type="text" id="cancelar-fecha" required placeholder="Ej: Lunes 03 ago">
+            </div>
+            <div class="campo">
+              <label for="cancelar-hora">Horario</label>
+              <input type="text" id="cancelar-hora" required placeholder="Ej: 17:00">
+            </div>
+            <button class="btn btn-outline" type="submit">
+              <i class="bi bi-x-circle"></i> Cancelar / reprogramar
+            </button>
+          </form>
+          <p class="form-confirmacion" id="cancelar-confirmacion"><i class="bi bi-check-circle-fill"></i> ¡Listo! Se abrió WhatsApp con tu pedido.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section id="faq" style="background:var(--bruma-alt);">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Dudas frecuentes</span>
+        <h2>Preguntas antes de escribir</h2>
+      </div>
+      <div class="faq-lista" data-faq data-reveal-group></div>
+    </div>
+  </section>
+
+  <!-- ================= CTA FINAL ================= -->
+  <section>
+    <div class="container">
+      <div class="cta-final reveal">
+        <span class="eyebrow" style="justify-content:center;">Último paso</span>
+        <h2>¿Listo para pedir tu turno?</h2>
+        <p>Escribime por WhatsApp y coordinamos el día y horario que mejor te quede.</p>
+        <a class="btn btn-cobre" data-wa-link href="#" target="_blank" rel="noopener">
+          <i class="bi bi-whatsapp"></i> Pedir turno por WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="#inicio" class="brand">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span data-nombre>Consultorio</span>
+        </a>
+        <p style="margin-top:14px; max-width:34ch;" data-titulo-profesional></p>
+      </div>
+      <div>
+        <h4>Navegación</h4>
+        <ul class="footer-links">
+          <li><a href="#modalidades">Modalidades</a></li>
+          <li><a href="#especialidades">Especialidades</a></li>
+          <li><a href="#pedir-turno">Pedir turno</a></li>
+          <li><a href="#faq">Preguntas frecuentes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul class="footer-links">
+          <li><a data-wa-link href="#" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i> <span data-wa-numero></span></a></li>
+          <li><a data-email href="#"><i class="bi bi-envelope"></i> <span data-email></span></a></li>
+          <li><i class="bi bi-geo-alt"></i> <span data-direccion></span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="anio"></span> · Consultorio de psicología. Todos los derechos reservados.</span>
+      
+  </div>
+</footer>
+
+<!-- Botón flotante persistente -->
+<a class="wa-flotante" data-wa-link href="#" target="_blank" rel="noopener" aria-label="Pedir turno por WhatsApp">
+  <i class="bi bi-whatsapp"></i>
+  <span>Pedir turno</span>
+</a>
+
+<script>document.getElementById("anio").textContent = new Date().getFullYear();</script>
+<script src="js/animations.js"></script>
+<script src="js/main.js"></script>
+<script src="js/turno.js"></script>
+</body>
+</html>
