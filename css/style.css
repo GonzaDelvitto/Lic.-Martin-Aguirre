@@ -379,6 +379,105 @@ section{ padding:96px 0; }
 .credenciales i{ color:var(--musgo); margin-top:3px; }
 
 /* ===================================================================
+   PREVISUALIZACION DE INSTAGRAM
+   =================================================================== */
+.ig-preview{
+  display:block;
+  margin-top:32px;
+  background:var(--blanco);
+  border:1px solid var(--arena);
+  border-radius:var(--radius-lg);
+  padding:24px;
+  text-decoration:none;
+  color:inherit;
+  transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+.ig-preview:hover{
+  transform:translateY(-4px);
+  box-shadow:var(--shadow-soft);
+  border-color:rgba(181,98,46,0.35);
+}
+.ig-preview-header{
+  display:flex;
+  align-items:flex-start;
+  gap:16px;
+}
+.ig-preview-avatar{
+  width:64px; height:64px;
+  border-radius:50%;
+  flex-shrink:0;
+  overflow:hidden;
+  position:relative;
+  background:linear-gradient(160deg, var(--arena), var(--bruma-alt));
+  padding:2.5px;
+  background-image:linear-gradient(135deg, #f9ce34, #ee2a7b 45%, #6228d7);
+}
+.ig-preview-avatar img{
+  width:100%; height:100%;
+  object-fit:cover;
+  border-radius:50%;
+  border:2.5px solid var(--blanco);
+}
+.ig-preview-avatar .foto-fallback{
+  width:100%; height:100%;
+  display:flex; align-items:center; justify-content:center;
+  border-radius:50%;
+  border:2.5px solid var(--blanco);
+  background:var(--bruma-alt);
+  font-family:var(--font-display);
+  font-weight:600;
+  color:var(--musgo-claro);
+}
+.ig-preview-info{ min-width:0; flex:1; }
+.ig-preview-usuario{
+  display:flex; align-items:center; gap:6px;
+  font-family:var(--font-display);
+  font-weight:600;
+  font-size:1rem;
+  color:var(--musgo);
+}
+.ig-preview-usuario i{ color:#c1327a; font-size:1.05rem; }
+.ig-preview-bio{
+  display:block;
+  font-size:.86rem;
+  color:var(--tinta-suave);
+  margin-top:4px;
+}
+.ig-preview-stats{
+  display:flex;
+  gap:16px;
+  flex-wrap:wrap;
+  margin-top:10px;
+  font-size:.82rem;
+  color:var(--tinta-suave);
+}
+.ig-preview-stats strong{ color:var(--tinta); font-weight:700; }
+.ig-preview-grid{
+  display:grid;
+  grid-template-columns:repeat(6, 1fr);
+  gap:6px;
+  margin-top:18px;
+}
+@media (max-width:480px){ .ig-preview-grid{ grid-template-columns:repeat(3, 1fr); } }
+.ig-preview-grid div{
+  aspect-ratio:1/1;
+  border-radius:6px;
+  overflow:hidden;
+  background:var(--bruma-alt);
+}
+.ig-preview-grid img{ width:100%; height:100%; object-fit:cover; }
+.ig-preview-cta{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  margin-top:18px;
+  font-size:.85rem;
+  font-weight:600;
+  color:var(--cobre-oscuro);
+}
+.ig-preview-cta i{ font-size:.8rem; }
+
+/* ===================================================================
    ESPECIALIDADES
    =================================================================== */
 .especialidades-grid{

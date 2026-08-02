@@ -4,6 +4,7 @@ document.addEventListener("DOMContentLoaded", () => {
     .then((data) => {
       renderContacto(data);
       renderPsicologo(data);
+      renderInstagram(data);
       renderModalidades(data);
       renderEspecialidades(data);
       renderProceso(data);
@@ -88,6 +89,58 @@ function renderPsicologo(data) {
       credEl.appendChild(li);
     });
   }
+}
+
+/* -------------------------------------------------------------
+   Previsualización de Instagram (tarjeta de perfil clickeable)
+------------------------------------------------------------- */
+function renderInstagram(data) {
+  const ig = data.contacto && data.contacto.instagram;
+  if (!ig) return;
+  const p = data.psicologo;
+
+  document.querySelectorAll("[data-ig-preview]").forEach((el) => (el.href = ig.url));
+  document.querySelectorAll("[data-ig-link]").forEach((el) => (el.href = ig.url));
+  document.querySelectorAll("[data-ig-usuario]").forEach((el) => (el.textContent = ig.usuario));
+  document.querySelectorAll("[data-ig-usuario-footer]").forEach((el) => (el.textContent = ig.usuario));
+  document.querySelectorAll("[data-ig-bio]").forEach((el) => (el.textContent = ig.bioCorta || ""));
+  document.querySelectorAll("[data-ig-publicaciones]").forEach((el) => (el.textContent = ig.publicaciones || "0"));
+  document.querySelectorAll("[data-ig-seguidores]").forEach((el) => (el.textContent = ig.seguidores || "0"));
+  document.querySelectorAll("[data-ig-seguidos]").forEach((el) => (el.textContent = ig.seguidos || "0"));
+
+  document.querySelectorAll("[data-ig-avatar]").forEach((el) => {
+    el.innerHTML = "";
+    const img = document.createElement("img");
+    img.src = p.foto;
+    img.alt = `Foto de perfil de Instagram de ${p.nombre}`;
+    img.onerror = () => {
+      img.remove();
+      const inicial = document.createElement("div");
+      inicial.className = "foto-fallback";
+      inicial.textContent = p.nombre
+        .split(" ")
+        .filter((w) => w.length > 2)
+        .slice(0, 2)
+        .map((w) => w[0])
+        .join("");
+      el.appendChild(inicial);
+    };
+    el.appendChild(img);
+  });
+
+  document.querySelectorAll("[data-ig-grid]").forEach((el) => {
+    el.innerHTML = "";
+    (ig.fotos || []).slice(0, 6).forEach((src) => {
+      const div = document.createElement("div");
+      const img = document.createElement("img");
+      img.src = src;
+      img.alt = "";
+      img.loading = "lazy";
+      img.onerror = () => div.remove();
+      div.appendChild(img);
+      el.appendChild(div);
+    });
+  });
 }
 
 /* -------------------------------------------------------------

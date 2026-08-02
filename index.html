@@ -101,6 +101,27 @@
         <p data-titulo-profesional style="font-family:var(--font-mono); font-size:.85rem; color:var(--musgo); margin-bottom:24px;"></p>
         <div data-bio></div>
         <ul class="credenciales" data-credenciales></ul>
+
+        <!-- Previsualización de Instagram (estilo tarjeta de perfil) -->
+        <a class="ig-preview" data-ig-preview href="#" target="_blank" rel="noopener" aria-label="Ver perfil de Instagram">
+          <div class="ig-preview-header">
+            <div class="ig-preview-avatar" data-ig-avatar></div>
+            <div class="ig-preview-info">
+              <span class="ig-preview-usuario">
+                <i class="bi bi-instagram"></i>
+                <span data-ig-usuario></span>
+              </span>
+              <span class="ig-preview-bio" data-ig-bio></span>
+              <div class="ig-preview-stats">
+                <span><strong data-ig-publicaciones></strong> publicaciones</span>
+                <span><strong data-ig-seguidores></strong> seguidores</span>
+                <span><strong data-ig-seguidos></strong> seguidos</span>
+              </div>
+            </div>
+          </div>
+          <div class="ig-preview-grid" data-ig-grid></div>
+          <span class="ig-preview-cta">Ver perfil completo <i class="bi bi-box-arrow-up-right"></i></span>
+        </a>
       </div>
     </div>
   </section>
@@ -246,6 +267,7 @@
         <h4>Contacto</h4>
         <ul class="footer-links">
           <li><a data-wa-link href="#" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i> <span data-wa-numero></span></a></li>
+          <li><a data-ig-link href="#" target="_blank" rel="noopener"><i class="bi bi-instagram"></i> <span data-ig-usuario-footer></span></a></li>
           <li><a data-email href="#"><i class="bi bi-envelope"></i> <span data-email></span></a></li>
           <li><i class="bi bi-geo-alt"></i> <span data-direccion></span></li>
         </ul>

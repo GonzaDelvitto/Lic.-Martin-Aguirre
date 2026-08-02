@@ -20,7 +20,23 @@
     "mensajePredefinido": "Hola, quiero pedir un turno con el Lic. Aguirre.",
     "horarioAtencionTurnos": "Turnos por WhatsApp: Lunes a Viernes de 9 a 19 hs",
     "direccion": "Av. Rivadavia 1234, Piso 3° Of. B, CABA",
-    "email": "contacto@consultorio-aguirre.com.ar"
+    "email": "contacto@consultorio-aguirre.com.ar",
+    "instagram": {
+      "usuario": "@martinaguirre.psicologo",
+      "url": "https://www.instagram.com/martinaguirre.psicologo/",
+      "publicaciones": "128",
+      "seguidores": "3.4K",
+      "seguidos": "210",
+      "bioCorta": "Psicólogo · Terapia cognitivo-conductual · Turnos por WhatsApp",
+      "fotos": [
+        "./img/primerafoto.png",
+        "./img/segundafoto.png",
+        "./img/primerafoto.png",
+        "./img/segundafoto.png",
+        "./img/primerafoto.png",
+        "./img/segundafoto.png"
+      ]
+    }
   },
   "modalidades": [
     {
